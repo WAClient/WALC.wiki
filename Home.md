@@ -19,6 +19,8 @@ You can enable all required permission from Snap Store.
 
 This issue is related to SnapCraft Font Cache as defined [here](https://github.com/electron-userland/electron-builder/issues/5217#issuecomment-700707564) and [here](https://forum.snapcraft.io/t/snapped-app-not-loading-fonts-on-fedora-and-arch/12484/17), try clearing the font cache and restart WALC.
 
+```
 sudo rm /var/cache/fontconfig/*
 rm ~/.cache/fontconfig/*
 fc-cache -r 
+```
